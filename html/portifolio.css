@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e0f7fa 0%, #d1ecd3 50%, #fffde7 100%);
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #ffffffcc;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(0, 128, 128, 0.08);
+    border: solid 2px #000000;
+}
+
+h1 {
+    color: #388e3c;
+    background: linear-gradient(90deg, #388e3c 60%, #1976d2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.5em;
+}
+
+h2 {
+    color: #1976d2;
+    margin-top: 30px;
+}
+
+.projetos {
+    margin-bottom: 30px;
+}
+
+.projeto {
+    margin-bottom: 15px;
+    background: #e8f5e9;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.sobre {
+    background: #f9f6da;
+    padding: 15px;
+    border-radius: 6px;
+
+}
+
+.habilidades {
+    border-radius: 10px;
+    background-color: #85c889;
+    display: flexbox space-between;
+    height: 250px;
+    margin-bottom: 30px;
+}
+
+.H-hard-skills {
+    margin-bottom: 30px;
+
+}
+
+
+.hard-skills ul {
+    margin-bottom: 20px;
+    background-color: #eded8e;
+    padding: 10px;
+    padding-left: 35px;
+    padding-right: 20px;
+    border-radius: 10px;
+    list-style-type: unset;
+    display: inline-block;
+    position: relative;
+    left: 30px;
+    top: 13px;
+}
+
+.foto-perfil {
+    margin: 30px;
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    bottom: 190px;
+    right: 12px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    position: relative;
+}
+
+.foto-perfil {
+    border: 4px solid #000000;
+}
+
+.H-soft-skills {
+    margin-bottom: 30px;
+}
+
+.soft-skills ul {
+    margin-bottom: 20px;
+    background-color:#eded8e;
+    padding: 10px;
+    padding-left: 20px;
+    border-radius: 10px;
+    list-style-type: unset;
+    display: inline-block;
+    position: relative;
+    left: 560px;
+    bottom: 401px;
+
+}
+
+
+
+
+
+.objetivos {
+    background: #79c0ef;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+.objetivos h2 {
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.objetivos p {
+    color: #000000;
+    margin: 0;
+}
+
+.contato {
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.contato a {
+    color: #388e3c;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+.contato a:hover {
+    color: #1976d2;
+}

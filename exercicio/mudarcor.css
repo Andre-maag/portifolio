@@ -1,0 +1,43 @@
+h1 {
+    color: blue;
+}
+
+body {
+    background-color: rgb(77, 181, 77);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    list-style-type: square;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+table,
+td,
+th {
+    border: solid 1px black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: #784caf;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 9px #999;
+}
+
+.habilidades {
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
